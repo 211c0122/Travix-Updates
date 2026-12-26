@@ -1,10 +1,10 @@
 {
-  "free": 176,
-  "developer": 81,
+  "free": 177,
+  "developer": 82,
   "version": "6.2",
   "sha256": {
-    "Travix-Free-6.2-176-signed.apk": "6f2d53798be46a346c7288243704c1ec1a04b2dc134206aaabae537af58ac6b8",
-    "Travix-Free-6.1-176-signed.apk": "6f2d53798be46a346c7288243704c1ec1a04b2dc134206aaabae537af58ac6b8",
-    "Travix-Free-6.0-176-signed.apk": "6f2d53798be46a346c7288243704c1ec1a04b2dc134206aaabae537af58ac6b8"
+    "Travix-Free-6.2-177-signed.apk": "973105851d694260c387be76fbbf33f2e62644562ec3bcae9dbac3bef67d530b",
+    "Travix-Free-6.1-177-signed.apk": "973105851d694260c387be76fbbf33f2e62644562ec3bcae9dbac3bef67d530b",
+    "Travix-Free-6.0-177-signed.apk": "973105851d694260c387be76fbbf33f2e62644562ec3bcae9dbac3bef67d530b"
   }
 }
